@@ -2341,7 +2341,12 @@ const motorCourse = getCourseById('course-2');
 assert(Boolean(motorCourse) && motorCourse!.title === 'التعلم الحركي', '24.1 مقرر course-2 موجود باسم العرض المعتمد «التعلم الحركي»');
 const motorChapters = getChaptersByCourse('course-2');
 assert(motorChapters.length === 1 && motorChapters[0].id === 'chap-motor-skill', '24.2 الفصل الأول «المهارة الحركية» (chap-motor-skill) مضاف لمقرر course-2');
-assert(motorChapters[0].status === 'draft' && motorChapters[0].chapterQuiz === undefined, '24.3 الفصل في وضع مسودة غير منشورة ولا يعرض اختباراً غير معتمد');
+assert(
+  motorChapters[0].status === 'draft' &&
+    motorChapters[0].chapterQuiz !== undefined &&
+    motorChapters[0].chapterQuiz.questions.length === 50,
+  '24.3 الفصل الأول لمقرر التعلم الحركي يتيح اختبار الـ 50 سؤالاً للطلاب في الإنتاج (قرار 056) مع الإبقاء على حالة الفصل دون تعديل غير مصرح به'
+);
 const motorTopics = getTopicsByChapter('chap-motor-skill');
 assert(motorTopics.length === 6, '24.4 عدد الموضوعات المضافة في الفصل الأول يساوي 6 (T01–T06)');
 const EXPECTED_MOTOR_VIDEO_IDS = [

@@ -1011,7 +1011,7 @@ const DRAFT_QUESTIONS: GovernedQuizQuestion[] = [
       "id": "TF-12",
       "type": "true_false",
       "order": 37,
-      "prompt": "الاستلام (المقف) من المهارات الانتقالية.",
+      "prompt": "الاستلام (اللقف) من المهارات الانتقالية.",
       "correctAnswer": false,
       "explanation": "صنفه المرجع ضمن المعالجة والتناول.",
       "sourceReference": "الموضوع T03، ص9–11 (المصدر)"

@@ -7,9 +7,9 @@
  * - الكتاب: «التعلم الحركي» — جامعة جنوب الوادي / كلية علوم الرياضة (الفرقة الرابعة)
  * - الفصل الأول: «المهارة الحركية» (ص3–17)
  *
- * ملاحظة حوكمة:
- * - الفصل مجهز محلياً في وضع مسودة (draft) بانتظار الاعتماد النهائي من الإدارة المركزية.
- * - بنك الأسئلة (50 سؤالاً) محفوظ في مسار المسودات المعزول drafts/ وغير منشور للطلاب حتى الاعتماد.
+ * ملاحظة نشر وحوكمة:
+ * - اختبار الفصل الأول (50 سؤالاً) منشور للطلاب كمادة تدريبية تعليمية بناءً على قرار الإدارة المركزية رقم 056.
+ * - مسودة بنك الأسئلة الأصلية تظل معزولة في drafts/ بدون اختلاق بيانات اعتماد أكاديمي رسمي.
  */
 
 import type { Chapter, AcademicReference } from '../../types/academic.ts';
@@ -17,8 +17,6 @@ import {
   CHAPTER_1_MOTOR_SKILL_TOPICS,
   MOTOR_LEARNING_CHAPTER_1_STUDENT_QUIZ_BLOCK,
 } from './motorLearningChapter1Data.ts';
-
-const isDevPreviewMode = Boolean(import.meta.env && import.meta.env.DEV);
 
 /**
  * المراجع الأكاديمية المسجلة لمقرر التعلم الحركي
@@ -58,7 +56,7 @@ export const CHAPTER_1_MOTOR_SKILL: Chapter = {
     'استيعاب تدفق المعلومات والتغذية الراجعة والذاكرة الحركية وخصائص المهارات الخمس.',
   ],
   topics: CHAPTER_1_MOTOR_SKILL_TOPICS,
-  chapterQuiz: isDevPreviewMode ? MOTOR_LEARNING_CHAPTER_1_STUDENT_QUIZ_BLOCK : undefined,
+  chapterQuiz: MOTOR_LEARNING_CHAPTER_1_STUDENT_QUIZ_BLOCK,
 };
 
 export const MOTOR_LEARNING_OFFICIAL_CHAPTERS: Chapter[] = [
